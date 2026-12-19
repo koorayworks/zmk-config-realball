@@ -1,0 +1,23 @@
+#ifdef REALBALL_HAS_RIGHT_TRACKBALL
+#include <input/processors.dtsi>
+#include "realball_layers.h"
+
+&zip_temp_layer {
+    require-prior-idle-ms = <300>;
+};
+
+&{/trackball_listener} {
+    input-processors = <&rb_trackball>, <&zip_temp_layer RB_MOUSE 5000>;
+    precise {
+        layers = <RB_PRECISE_MOUSE>;
+        input-processors = <&rb_trackball>, <&zip_xy_scaler 1 4>,
+                           <&zip_temp_layer RB_MOUSE 5000>;
+    };
+};
+
+/ {
+    mkp_input_listener {
+        input-processors = <&zip_temp_layer RB_MOUSE 10000>;
+    };
+};
+#endif

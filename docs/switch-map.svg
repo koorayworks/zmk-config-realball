@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1005" height="373" viewBox="0 0 1005 373" font-family="sans-serif" text-anchor="middle">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="206" y="34" font-size="16" font-weight="bold" fill="#333">左手（peripheral）</text>
+<text x="799" y="34" font-size="16" font-weight="bold" fill="#333">右手（central）</text>
+<rect x="23.0" y="102.9" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="51.0" y="124.9" font-size="15" font-weight="bold" fill="#1f2937">SW6</text>
+<text x="51.0" y="142.9" font-size="11" fill="#4b5563">Tab</text>
+<rect x="85.0" y="89.2" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="113.0" y="111.2" font-size="15" font-weight="bold" fill="#1f2937">SW5</text>
+<text x="113.0" y="129.2" font-size="11" fill="#4b5563">Q</text>
+<rect x="147.0" y="70.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="175.0" y="92.0" font-size="15" font-weight="bold" fill="#1f2937">SW4</text>
+<text x="175.0" y="110.0" font-size="11" fill="#4b5563">W</text>
+<rect x="209.0" y="57.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="237.0" y="79.0" font-size="15" font-weight="bold" fill="#1f2937">SW3</text>
+<text x="237.0" y="97.0" font-size="11" fill="#4b5563">E</text>
+<rect x="271.0" y="70.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="299.0" y="92.0" font-size="15" font-weight="bold" fill="#1f2937">SW2</text>
+<text x="299.0" y="110.0" font-size="11" fill="#4b5563">R</text>
+<rect x="333.0" y="79.9" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="361.0" y="101.9" font-size="15" font-weight="bold" fill="#1f2937">SW1</text>
+<text x="361.0" y="119.9" font-size="11" fill="#4b5563">T</text>
+<rect x="621.9" y="79.9" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="649.9" y="101.9" font-size="15" font-weight="bold" fill="#1f2937">SW1</text>
+<text x="649.9" y="119.9" font-size="11" fill="#4b5563">Y</text>
+<rect x="683.9" y="70.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="711.9" y="92.0" font-size="15" font-weight="bold" fill="#1f2937">SW2</text>
+<text x="711.9" y="110.0" font-size="11" fill="#4b5563">U</text>
+<rect x="745.9" y="57.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="773.9" y="79.0" font-size="15" font-weight="bold" fill="#1f2937">SW3</text>
+<text x="773.9" y="97.0" font-size="11" fill="#4b5563">I</text>
+<rect x="807.9" y="70.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="835.9" y="92.0" font-size="15" font-weight="bold" fill="#1f2937">SW4</text>
+<text x="835.9" y="110.0" font-size="11" fill="#4b5563">O</text>
+<rect x="869.9" y="89.2" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="897.9" y="111.2" font-size="15" font-weight="bold" fill="#1f2937">SW5</text>
+<text x="897.9" y="129.2" font-size="11" fill="#4b5563">P</text>
+<rect x="931.9" y="102.9" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="959.9" y="124.9" font-size="15" font-weight="bold" fill="#1f2937">SW6</text>
+<text x="959.9" y="142.9" font-size="11" fill="#4b5563">Bksp</text>
+<rect x="23.0" y="164.9" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="51.0" y="186.9" font-size="15" font-weight="bold" fill="#1f2937">SW12</text>
+<text x="51.0" y="204.9" font-size="11" fill="#4b5563">Ctrl</text>
+<rect x="85.0" y="151.2" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="113.0" y="173.2" font-size="15" font-weight="bold" fill="#1f2937">SW11</text>
+<text x="113.0" y="191.2" font-size="11" fill="#4b5563">A</text>
+<rect x="147.0" y="132.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="175.0" y="154.0" font-size="15" font-weight="bold" fill="#1f2937">SW10</text>
+<text x="175.0" y="172.0" font-size="11" fill="#4b5563">S</text>
+<rect x="209.0" y="119.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="237.0" y="141.0" font-size="15" font-weight="bold" fill="#1f2937">SW9</text>
+<text x="237.0" y="159.0" font-size="11" fill="#4b5563">D</text>
+<rect x="271.0" y="132.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="299.0" y="154.0" font-size="15" font-weight="bold" fill="#1f2937">SW8</text>
+<text x="299.0" y="172.0" font-size="11" fill="#4b5563">F</text>
+<rect x="333.0" y="141.9" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="361.0" y="163.9" font-size="15" font-weight="bold" fill="#1f2937">SW7</text>
+<text x="361.0" y="181.9" font-size="11" fill="#4b5563">G</text>
+<rect x="621.9" y="141.9" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="649.9" y="163.9" font-size="15" font-weight="bold" fill="#1f2937">SW7</text>
+<text x="649.9" y="181.9" font-size="11" fill="#4b5563">H</text>
+<rect x="683.9" y="132.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="711.9" y="154.0" font-size="15" font-weight="bold" fill="#1f2937">SW8</text>
+<text x="711.9" y="172.0" font-size="11" fill="#4b5563">J</text>
+<rect x="745.9" y="119.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="773.9" y="141.0" font-size="15" font-weight="bold" fill="#1f2937">SW9</text>
+<text x="773.9" y="159.0" font-size="11" fill="#4b5563">K</text>
+<rect x="807.9" y="132.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="835.9" y="154.0" font-size="15" font-weight="bold" fill="#1f2937">SW10</text>
+<text x="835.9" y="172.0" font-size="11" fill="#4b5563">L</text>
+<rect x="869.9" y="151.2" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="897.9" y="173.2" font-size="15" font-weight="bold" fill="#1f2937">SW11</text>
+<text x="897.9" y="191.2" font-size="11" fill="#4b5563">;</text>
+<rect x="931.9" y="164.9" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="959.9" y="186.9" font-size="15" font-weight="bold" fill="#1f2937">SW12</text>
+<text x="959.9" y="204.9" font-size="11" fill="#4b5563">'</text>
+<rect x="23.0" y="226.9" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="51.0" y="248.9" font-size="15" font-weight="bold" fill="#1f2937">SW18</text>
+<text x="51.0" y="266.9" font-size="11" fill="#4b5563">Shift</text>
+<rect x="85.0" y="213.2" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="113.0" y="235.2" font-size="15" font-weight="bold" fill="#1f2937">SW17</text>
+<text x="113.0" y="253.2" font-size="11" fill="#4b5563">Z</text>
+<rect x="147.0" y="194.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="175.0" y="216.0" font-size="15" font-weight="bold" fill="#1f2937">SW16</text>
+<text x="175.0" y="234.0" font-size="11" fill="#4b5563">X</text>
+<rect x="209.0" y="181.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="237.0" y="203.0" font-size="15" font-weight="bold" fill="#1f2937">SW15</text>
+<text x="237.0" y="221.0" font-size="11" fill="#4b5563">C</text>
+<rect x="271.0" y="194.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="299.0" y="216.0" font-size="15" font-weight="bold" fill="#1f2937">SW14</text>
+<text x="299.0" y="234.0" font-size="11" fill="#4b5563">V</text>
+<rect x="333.0" y="203.9" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="361.0" y="225.9" font-size="15" font-weight="bold" fill="#1f2937">SW13</text>
+<text x="361.0" y="243.9" font-size="11" fill="#4b5563">B</text>
+<rect x="621.9" y="203.9" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="649.9" y="225.9" font-size="15" font-weight="bold" fill="#1f2937">SW13</text>
+<text x="649.9" y="243.9" font-size="11" fill="#4b5563">N</text>
+<rect x="683.9" y="194.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="711.9" y="216.0" font-size="15" font-weight="bold" fill="#1f2937">SW14</text>
+<text x="711.9" y="234.0" font-size="11" fill="#4b5563">M</text>
+<rect x="745.9" y="181.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="773.9" y="203.0" font-size="15" font-weight="bold" fill="#1f2937">SW15</text>
+<text x="773.9" y="221.0" font-size="11" fill="#4b5563">,</text>
+<rect x="807.9" y="194.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="835.9" y="216.0" font-size="15" font-weight="bold" fill="#1f2937">SW16</text>
+<text x="835.9" y="234.0" font-size="11" fill="#4b5563">.</text>
+<rect x="869.9" y="213.2" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="897.9" y="235.2" font-size="15" font-weight="bold" fill="#1f2937">SW17</text>
+<text x="897.9" y="253.2" font-size="11" fill="#4b5563">/</text>
+<rect x="931.9" y="226.9" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="959.9" y="248.9" font-size="15" font-weight="bold" fill="#1f2937">SW18</text>
+<text x="959.9" y="266.9" font-size="11" fill="#4b5563">Esc</text>
+<rect x="23.0" y="288.9" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="51.0" y="310.9" font-size="15" font-weight="bold" fill="#1f2937">SW21</text>
+<text x="51.0" y="328.9" font-size="11" fill="#4b5563">GUI</text>
+<rect x="337.3" y="290.1" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="365.3" y="312.1" font-size="15" font-weight="bold" fill="#1f2937">SW20</text>
+<text x="365.3" y="330.1" font-size="9" fill="#4b5563">NUMBERS</text>
+<rect x="398.7" y="300.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="426.7" y="322.0" font-size="15" font-weight="bold" fill="#1f2937">SW19</text>
+<text x="426.7" y="340.0" font-size="11" fill="#4b5563">Space*</text>
+<rect x="556.2" y="300.0" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="584.2" y="322.0" font-size="15" font-weight="bold" fill="#1f2937">SW19</text>
+<text x="584.2" y="340.0" font-size="11" fill="#4b5563">Enter</text>
+<rect x="617.6" y="290.1" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="645.6" y="312.1" font-size="15" font-weight="bold" fill="#1f2937">SW20</text>
+<text x="645.6" y="330.1" font-size="9" fill="#4b5563">SYMBOLS</text>
+<rect x="931.9" y="288.9" width="56.0" height="56.0" rx="6" fill="#f4f6fa" stroke="#8a94a6"/>
+<text x="959.9" y="310.9" font-size="15" font-weight="bold" fill="#1f2937">SW21</text>
+<text x="959.9" y="328.9" font-size="11" fill="#4b5563">Alt</text>
+</svg>

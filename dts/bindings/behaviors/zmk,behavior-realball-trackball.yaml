@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: MIT
+description: Realballのcentralでトラックボールを調整する
+compatible: "zmk,behavior-realball-trackball"
+include: one_param.yaml

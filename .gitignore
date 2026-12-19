@@ -1,0 +1,10 @@
+build/
+artifacts/
+.west/
+__pycache__/
+zmk/
+/zephyr/*
+!/zephyr/module.yml
+modules/
+tools/
+bootloader/

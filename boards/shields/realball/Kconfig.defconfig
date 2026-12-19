@@ -1,0 +1,10 @@
+if SHIELD_REALBALL_LEFT || SHIELD_REALBALL_RIGHT
+config ZMK_KEYBOARD_NAME
+    default "Realball v2"
+config ZMK_SPLIT
+    default y
+endif
+if SHIELD_REALBALL_RIGHT
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+endif

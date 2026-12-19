@@ -1,0 +1,25 @@
+# SPDX-License-Identifier: MIT
+config REALBALL_TRACKBALL
+    def_bool DT_HAS_ZMK_INPUT_PROCESSOR_REALBALL_TRACKBALL_ENABLED
+    depends on PAW3395 && ZMK_POINTING
+
+if REALBALL_TRACKBALL
+config REALBALL_TRACKBALL_ROTATION
+    int "Trackball rotation (0, 90, 180, 270)"
+    range 0 270
+    default 0
+config REALBALL_TRACKBALL_INVERT_X
+    bool "Invert pointer X"
+    default y
+config REALBALL_TRACKBALL_INVERT_Y
+    bool "Invert pointer Y"
+config REALBALL_TRACKBALL_SCROLL_DIVISOR
+    int "Scroll divisor"
+    range 1 64
+    default 16
+config REALBALL_TRACKBALL_SCROLL_INVERT_X
+    bool "Invert horizontal scroll"
+config REALBALL_TRACKBALL_SCROLL_INVERT_Y
+    bool "Invert vertical scroll"
+    default y
+endif

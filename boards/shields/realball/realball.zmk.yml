@@ -1,0 +1,8 @@
+file_format: "1"
+id: realball
+name: Realball v2 XIAO Plus
+type: shield
+url: https://github.com/zmkfirmware/zmk
+requires: [seeed_xiao]
+features: [keys, pointer, studio]
+siblings: [realball_left, realball_right]

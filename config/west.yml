@@ -1,0 +1,26 @@
+manifest:
+  remotes:
+    - name: zmkfirmware
+      url-base: https://github.com/zmkfirmware
+    - name: nykxx
+      url-base: https://github.com/nykxx
+
+  projects:
+    - name: zmk
+      remote: zmkfirmware
+      # 動作確認したリビジョン。.github/workflows/build.ymlも同じ値にする。
+      revision: 08a86e6690e06399334f8f52eca558ff12a09fbd
+      import:
+        file: app/west.yml
+        name-allowlist: [zephyr, cmsis, cmsis-dsp, hal_nordic, segger, lvgl, mbedtls, tinycrypt, zcbor, nanopb, zmk-studio-messages]
+    - name: zmk-module-ecscan
+      remote: nykxx
+      revision: main
+      path: modules/ecscan
+    - name: zmk-paw3395-driver
+      remote: nykxx
+      revision: main
+      path: modules/paw3395
+
+  self:
+    path: config
