@@ -4,6 +4,8 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: nykxx
       url-base: https://github.com/nykxx
+    - name: koorayworks
+      url-base: https://github.com/koorayworks
 
   projects:
     - name: zmk
@@ -21,6 +23,10 @@ manifest:
       remote: nykxx
       revision: main
       path: modules/paw3395
+    # US配列の記号をJISホストで意図どおり出すためのビヘイビア集
+    - name: zmk-behavior-jpkeysforuslayout
+      remote: koorayworks
+      revision: main
 
   self:
     path: config

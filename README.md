@@ -3,6 +3,8 @@
 21キー×左右のEC電極、XIAO nRF52840 Plus、右手にはPAW3395を接続した構成に対応したFWです。　　
 ZMKのsplit構成で、**右手がcentral、左手がperipheral**です。PCとのUSB・Bluetooth接続、ZMK Studioは右手を使用します。
 
+このフォークでは、デフォルトのキーマップ配置のまま、記号キーを [jpkeysforuslayout](https://github.com/koorayworks/zmk-behavior-jpkeysforuslayout) で変換し、JIS配列のホストでもUS配列の意図どおりの記号が出るようにしています（BASEの `;:` `'"` とSYMBOLSレイヤの記号。`! # $ % -` はJISでも同じためそのまま）。
+
 このリポジトリはZMKの設定とRealballのshieldを提供します。`zephyr/module.yml` でshieldを登録し、`config/west.yml` で [EC走査と電池測定](https://github.com/nykxx/zmk-module-ecscan) と [PAW3395ドライバー](https://github.com/nykxx/zmk-paw3395-driver) を取り込みます。
 
 ## 左右の拡張端子

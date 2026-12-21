@@ -8,6 +8,7 @@
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/outputs.h>
 #include <dt-bindings/zmk/pointing.h>
+#include <behaviors/jpkeysforuslayout.dtsi>
 #ifdef REALBALL_HAS_RIGHT_TRACKBALL
 #include <dt-bindings/realball/trackball.h>
 #define RB_TB(cmd) &rb_tb RB_##cmd
@@ -72,18 +73,21 @@
             display-name = "BASE";
             bindings = <
                 &kp TAB    &kp Q  &kp W  &kp E  &kp R            &kp T         &kp Y    &kp U            &kp I      &kp O    &kp P     &kp BSPC
-                &kp LCTRL  &kp A  &kp S  &kp D  &kp F            &kp G         &kp H    &kp J            &kp K      &kp L    &kp SEMI  &kp SQT
+                &kp LCTRL  &kp A  &kp S  &kp D  &kp F            &kp G         &kp H    &kp J            &kp K      &kp L    &jp_semicoloncolon  &jp_quotedquote
                 &kp LSHFT  &kp Z  &kp X  &kp C  &kp V            &kp B         &kp N    &kp M            &kp COMMA  &kp DOT  &kp FSLH  &kp ESC
                 &kp LGUI                        &mo RB_NUMBERS   RB_SCROLL_OR(SPACE)     &kp RET  &mo RB_SYMBOLS                                 &kp RALT
             >;
         };
 
+        /* 記号はJISホストで意図した文字が出るようjpkeysforuslayoutで変換する。
+           バックスラッシュだけモジュールに無いのでINT_RO（ろキー）を直接使う。
+           jp_lbrace/jp_lbrkt等は名前とJISでの出力が逆（lbrace→[、lbrkt→{）なので注意。 */
         symbol_layer {
             display-name = "SYMBOLS";
             bindings = <
-                &trans  &kp EXCL  &kp AT  &kp HASH  &kp DLLR  &kp PRCNT     &kp CARET  &kp AMPS   &kp ASTRK  &kp LPAR  &kp RPAR  &trans
-                &trans  &none     &none   &none     &none     &none         &kp MINUS  &kp EQUAL  &kp LBKT   &kp RBKT  &kp BSLH  &kp GRAVE
-                &trans  &none     &none   &none     &none     &none         &kp UNDER  &kp PLUS   &kp LBRC   &kp RBRC  &kp PIPE  &kp TILDE
+                &trans  &kp EXCL  &jp_at    &kp HASH  &kp DLLR  &kp PRCNT     &jp_caret  &jp_amp   &jp_aster  &jp_lpar  &jp_rpar  &trans
+                &trans  &none     &none     &none     &none     &none         &kp MINUS  &jp_equal &jp_lbrace &jp_rbrace &kp INT_RO &jp_baqt
+                &trans  &none     &none     &none     &none     &none         &jp_under  &jp_plus  &jp_lbrkt  &jp_rbrkt &jp_pipe   &jp_tilde
                 &trans                              &trans    &trans        &trans     &trans                                    &trans
             >;
         };
